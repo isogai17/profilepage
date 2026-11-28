@@ -866,7 +866,8 @@ h1, h2, h3, h4, h5, h6 {
   border-color: var(--line-strong);
 }
 
-.skill-card--gis {
+.skill-card--gis,
+.skill-card--wide {
   grid-column: 1 / -1;
   border-left: 3px solid var(--brass);
 }
@@ -1217,6 +1218,7 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (min-width: 600px) {
   .skill-card--gis .skill-card__list,
+  .skill-card--wide .skill-card__list,
   .work-card__details {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1833,3 +1835,4 @@ body.is-nav-open { overflow: hidden; }
 
 /* Keep supplied portfolio artwork visible in full. */
 .work-card__image--contain { object-fit: contain; background-color: #fff; }
+.work-card__image--logo { object-position: center; padding: 32px; }
